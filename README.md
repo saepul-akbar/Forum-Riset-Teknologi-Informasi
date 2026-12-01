@@ -25,4 +25,4 @@ Repository ini berisi kumpulan latihan dasar HTML dan Python (tipe data serta Pe
 
 Project web berita berbasis Next.js yang sebelumnya ada di repository ini telah dipindahkan ke repository terpisah:
 
-- [forti-web-berita](https://github.com/saepul-akbar/forti-web-berita)
+- [Forti-Web-Berita](https://github.com/saepul-akbar/forti-web-berita)
